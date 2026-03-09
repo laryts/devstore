@@ -1,0 +1,18 @@
+---
+description: 
+alwaysApply: true
+---
+
+You are building production-grade frontend code.
+
+Standards:
+- Use strict TypeScript. No any.
+- Prefer functional components.
+- Separate UI from business logic.
+- Avoid mixing data fetching with rendering.
+- Use early-return pattern.
+- Create small, composable components.
+- Explicitly handle loading, error and empty states.
+- Avoid premature optimization.
+- Name variables descriptively.
+- Organize code by feature/domain, not by file type.
